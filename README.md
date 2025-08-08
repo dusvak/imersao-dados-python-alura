@@ -18,13 +18,14 @@ This project demonstrates skills in data analysis, data cleaning, interactive vi
 ## Features
 *   **Sidebar filters:** Year, Seniority, Contract Type, and Company Size
 *   **Dynamic filtering:** All visualizations and metrics update instantly
-*   **Key metrics:**
+
+Key metrics:
 - Average Salary
 - Maximum Salary
 - Number of Records
 - Most Frequent Job Title
 
-*   **Interactive visualizations:**
+Interactive visualizations:
 
 - Top 10 jobs by average salary (bar chart)
 - Annual salary distribution (histogram)
@@ -34,7 +35,8 @@ This project demonstrates skills in data analysis, data cleaning, interactive vi
 
 ## Live Demo
 
-*   You can access this project and test the data filters here: https://dusvak-imersao-dados-python-alura-2025.streamlit.app/
+*   You can access this project and test the data filters here:
+*   https://dusvak-imersao-dados-python-alura-2025.streamlit.app/
 
 
 ## Project Structure
